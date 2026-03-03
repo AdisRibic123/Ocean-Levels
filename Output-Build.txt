@@ -1,0 +1,6 @@
+﻿Build started at 12:05 PM...
+1>------ Build started: Project: Oceanlevels, Configuration: Debug x64 ------
+1>  Oceanlevels.cpp
+1>  Oceanlevels.vcxproj -> C:\Users\imsos\source\repos\Oceanlevels\x64\Debug\Oceanlevels.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 12:05 PM and took 02.733 seconds ==========
